@@ -20,7 +20,7 @@ document.querySelectorAll('[data-count]').forEach(el => cio.observe(el));
 document.getElementById('contact-form').addEventListener('submit', e => {
   e.preventDefault();
   const f = new FormData(e.target);
-  location.href = `mailto:info@example.com?subject=${encodeURIComponent('Assessment request from ' + f.get('name'))}&body=${encodeURIComponent(f.get('message') + '\n\n' + f.get('email'))}`;
+  location.href = `mailto:info@rdecker.com?subject=${encodeURIComponent('Assessment request from ' + f.get('name'))}&body=${encodeURIComponent(f.get('message') + '\n\n' + f.get('email'))}`;
 });
 document.getElementById('year').textContent = new Date().getFullYear();
 // Service filter tabs
